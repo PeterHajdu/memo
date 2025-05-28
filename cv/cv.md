@@ -1,6 +1,12 @@
 # Peter Hajdu
 
+ * email: a @ b . c
+ * phone: +500500500
+ * github: https://github.com/PeterHajdu
+
 ## Professional summary
+
+**Senior backend software engineer with 15+ years of experience.**
 
 Open source contributor. Have many years programming experience on different unix variants (Linux, OpenBSD). Have deep understanding of functional programming principles (scala, haskell). Have deep understanding of object oriented programming (c++, python). Understands and can apply design patterns. Productive by using and creating scripts (bash), friend of UNIX toolbox philosophy. Used centralized and distributed version control systems (git, subversion, clearcase). Enjoys using Extreme Programming practices, pair programming, TDD and BDD. Have experience on Agile project management, played different roles in Scrum projects (team member, scrum master). Understands basic data science principles.
 
@@ -45,6 +51,7 @@ Open source contributor. Have many years programming experience on different uni
 
 #### Expat Engineer / Bangalore India / Jan 2012 - Jun 2012
 
+ * Played major role in moving NTHLR development from India to Budapest.
  * Gained necessary knowledge to support new development teams in Budapest.
  * Rewrote test coverage framework for easier use.
  * Held introductory trainings about unit testing.
@@ -72,7 +79,7 @@ Open source contributor. Have many years programming experience on different uni
 
 ## Education
 
-Budapest University of Technology and Economics 2002 - 2010:
+### Budapest University of Technology and Economics 2002 - 2010:
 
  * Master of Science (MSc), Electrical Engineering
  * Infocommunication systems / Network security specialization
