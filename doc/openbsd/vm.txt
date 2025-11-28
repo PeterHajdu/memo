@@ -1,0 +1,18 @@
+rcctl enable vmd
+rcctl start vmd
+
+vmctl create -s 50G disk.qcow2
+
+vmctl start -m 1G -L -i 1 -r install78.iso -d disk.qcow2 example
+vmctl start -m 1G -L -i 1 -d disk.qcow2 example
+
+vmctl status
+
+vmctl console example
+
+pf.conf
+
+match out on egress from 100.64.0.0/10 to any nat-to (egress)
+pass in proto { udp tcp } from 100.64.0.0/10 to any port domain \
+  rdr-to $dns_server port domain
+
