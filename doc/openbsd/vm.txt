@@ -16,3 +16,6 @@ match out on egress from 100.64.0.0/10 to any nat-to (egress)
 pass in proto { udp tcp } from 100.64.0.0/10 to any port domain \
   rdr-to $dns_server port domain
 
+match out on egress from 100.64.0.0/10 to any nat-to (egress)
+pass quick from 100.64.0.0/10 to any
+

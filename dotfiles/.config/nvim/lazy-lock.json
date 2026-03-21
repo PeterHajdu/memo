@@ -1,0 +1,6 @@
+{
+  "fzf": { "branch": "master", "commit": "a00df93e13280784ba6ba53a61f80509d3d0845a" },
+  "fzf.vim": { "branch": "master", "commit": "34a564c81f36047f50e593c1656f4580ff75ccca" },
+  "lazy.nvim": { "branch": "main", "commit": "306a05526ada86a7b30af95c5cc81ffba93fef97" },
+  "orgmode": { "branch": "master", "commit": "2fc30d36fd1c3e6086a7424858e19a52a29ae937" }
+}
