@@ -19,8 +19,7 @@ font -misc-fixed-medium-r-normal--13-120-75-75-C-70-iso10646-1
 # Use Mouse+$mod to drag floating windows to their wanted position
 floating_modifier $mod
 
-#set $terminal st -f inconsolata:pixelsize=20 tmux
-set $terminal st tmux
+set $terminal st -f inconsolata:pixelsize=25 tmux
 
 # start a terminal
 bindsym $mod+Return exec $terminal
@@ -44,6 +43,10 @@ bindsym $mod+Shift+Q kill
 
 # start dmenu (a program launcher)
 bindsym $mod+d exec dmenu_run
+
+# hu/en
+bindsym $mod+u exec setxkbmap hu
+bindsym $mod+o exec setxkbmap us
 
 # change focus
 bindsym $mod+h focus left
