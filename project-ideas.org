@@ -1,0 +1,2 @@
+ * ./pyenv/bin/ics-query at --tz=Europe/Budapest  2025-12-22 ./cal.ics  | grep SUMMARY
+ * fobsd
